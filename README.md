@@ -45,7 +45,9 @@ class SwiggyAdmin(admin.ModelAdmin):
 
 
 ## OUTPUT
-![alt text](<Screenshot 2026-12-01 141122.png>)
+![alt text](<Screenshot 2026-12-01 141639.png>)
+
+
 
 
 ## RESULT
